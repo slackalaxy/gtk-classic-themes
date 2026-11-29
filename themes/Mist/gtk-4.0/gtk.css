@@ -413,6 +413,11 @@ headerbar, .titlebar {
   color: @theme_fg_color; box-shadow: none;
 }
 headerbar:backdrop { color: #777777; }
+/* header bars take the colours of the Xfwm4 title bar (Firefox gets its title bar colours from here) */
+headerbar, .titlebar { background-color: #729fcf; background-image: none; border-bottom-color: #4a6787; color: #1a1a1a; }
+headerbar label.title, headerbar label.subtitle, headerbar .title, .titlebar label.title { color: #1a1a1a; }
+headerbar:backdrop, .titlebar:backdrop { background-color: #dedede; background-image: none; border-bottom-color: #a4a4a4; color: #000000; }
+headerbar:backdrop label.title, headerbar:backdrop label.subtitle, headerbar:backdrop .title, .titlebar:backdrop label.title { color: #000000; }
 headerbar .title { font-weight: bold; }
 headerbar .subtitle { font-size: smaller; opacity: 0.7; }
 window.csd { border-radius: 0; box-shadow: 0 2px 6px 1px alpha(black, 0.35), 0 0 0 1px #a4a4a4; }

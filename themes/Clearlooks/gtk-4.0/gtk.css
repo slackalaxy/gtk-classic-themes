@@ -522,6 +522,11 @@ headerbar, .titlebar {
   color: @theme_fg_color; box-shadow: none;
 }
 headerbar:backdrop { color: #73706d; }
+/* header bars take the colours of the Xfwm4 title bar (Firefox gets its title bar colours from here) */
+headerbar, .titlebar { background-color: #86abd9; background-image: linear-gradient(to bottom, #99bae3, #7ba2d2); border-bottom-color: #4e76a8; color: #1a1a1a; }
+headerbar label.title, headerbar label.subtitle, headerbar .title, .titlebar label.title { color: #1a1a1a; }
+headerbar:backdrop, .titlebar:backdrop { background-color: #dedcda; background-image: linear-gradient(to bottom, #ebeae9, #d5d3d1); border-bottom-color: #9d9996; color: #939393; }
+headerbar:backdrop label.title, headerbar:backdrop label.subtitle, headerbar:backdrop .title, .titlebar:backdrop label.title { color: #939393; }
 headerbar .title { font-weight: bold; }
 headerbar .subtitle { font-size: smaller; opacity: 0.7; }
 window.csd { border-radius: 3px 3px 0 0; box-shadow: 0 2px 6px 1px alpha(black, 0.35), 0 0 0 1px #73706d; }

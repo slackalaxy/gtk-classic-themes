@@ -13,7 +13,7 @@
 | Industrial | gtk-engines 2.20.2 Industrial | original | ported | ported | modified |
 | Mist | gtk-engines 2.20.2 Mist | original | ported | ported | new |
 | Redmond | gtk-engines 2.20.2 Redmond | original | ported | ported | original |
-| Redmond-aspen | gtk-engines 2.20.2 Redmond, dark colours after Greybird-dark | modified | ported | ported | modified |
+| Redmond-aspen-dark | gtk-engines 2.20.2 Redmond, dark colours after Greybird-dark | modified | ported | ported | modified |
 | ThinIce | gtk-engines 2.20.2 ThinIce | original | ported | ported | new |
 
 ## Credits
@@ -31,7 +31,7 @@ from the engine source and comparing the result pixel by pixel with real GTK2 re
 | ThinIce | gtk-engines 2.20.2 ThinIce: Tim Gerla, Tomas Ögren, Richard Hult |
 | Crux | gtk-engines 2.20.2 Crux: Arlo Rose (design), John Harper (implementation), Seth Nickell (GTK2 implementation), Josh Barrow (original GTK+ theme); Lapo Calamandrei and Thomas Wood for the later gtkrc |
 
-The Xfwm4 themes are based on the Xfwm4 themes of Casey Kirsle (Clearlooks, via [Clearlooks-Phenix](https://github.com/jpfleury/clearlooks-phenix)), Erçin Eker (Industrial) and xfwm4-themes (Crux, Redmond, Redmond-aspen). The dark colours of Redmond-aspen are taken from Greybird-dark.
+The Xfwm4 themes are based on the Xfwm4 themes of Casey Kirsle (Clearlooks, via [Clearlooks-Phenix](https://github.com/jpfleury/clearlooks-phenix)), Erçin Eker (Industrial) and xfwm4-themes (Crux, Redmond, Redmond-aspen-dark). The dark colours of Redmond-aspen-dark are taken from Greybird-dark.
 
 ## Licences
 The ports are derived from existing GPL/LGPL code, so they carry the same licences:
