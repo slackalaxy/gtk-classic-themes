@@ -25,7 +25,7 @@ Joke aside, that's not the type of AI slop where I simply asked the LLM to trans
 <tr>
 <td align="center"><sub>Mist</sub><br><a href="screenshots/Mist.png"><img src="screenshots/Mist.png" width="220"></a></td>
 <td align="center"><sub>Redmond</sub><br><a href="screenshots/Redmond.png"><img src="screenshots/Redmond.png" width="220"></a></td>
-<td align="center"><sub>Redmond-aspen</sub><br><a href="screenshots/Redmond-aspen.png"><img src="screenshots/Redmond-aspen.png" width="220"></a></td>
+<td align="center"><sub>Redmond-aspen-dark</sub><br><a href="screenshots/Redmond-aspen-dark.png"><img src="screenshots/Redmond-aspen-dark.png" width="220"></a></td>
 <td align="center"><sub>ThinIce</sub><br><a href="screenshots/ThinIce.png"><img src="screenshots/ThinIce.png" width="220"></a></td>
 </tr>
 </table>
@@ -62,7 +62,7 @@ gtk-overlay-scrolling=false
 ## Testing
 - **System**: CRUX (3.8) with Xfce (4.20)
 - **Toolkits**: GTK2 (2.24.33), GTK3 (3.24.52), GTK4 (4.24.1)
-- **Known quirks**: Gnumeric’s undo/redo arrow buttons keep a raised look; libadwaita apps mostly ignore these themes; Firefox draws its own dialog buttons; menu arrows and toolbar combo boxes may differ on other GTK versions.
+- **Known quirks**: Gnumeric’s undo/redo arrow buttons keep a raised look; libadwaita apps mostly ignore these themes; Firefox draws its own dialog buttons, takes the colours of its title bar and tab strip from the theme's header bars, and decides between its Light and Dark modes (Device) from the theme name, so only a theme whose name ends in `-dark` (Redmond-aspen-dark) is seen as dark; menu arrows and toolbar combo boxes may differ on other GTK versions.
 - **Not tested**: other desktops (MATE, Cinnamon, GNOME) and other GTK versions. Reports are welcome.
 
 ## Links
